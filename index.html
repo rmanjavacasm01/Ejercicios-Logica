@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Problemas de lógica</h1>
+    <button id="btn_acumulador">Acumulador</button>
+    <button id="btn_intervalo">Acumulador</button>
+
+
+    <script>
+        document.getElementById("btn_acumulador").addEventListener("click",acumulaNumeros);
+        document.getElementById("btn_intervalo").addEventListener("click",acumulaNumeros);
+
+        function acumulaNumeros(){
+            let acumulacion=0
+            let numero=prompt("Dime un número que lo sume");
+            while ( numero!=0 ){
+                acumulacion = acumulacion + Number(numero);
+                numero=prompt("Dime un numero que lo sume");
+            }
+            alert(" El acumulado es "  + acumulacion);
+        }
+
+        function estaIntervalo(){
+
+            let numero=prompt("Dime un número, el que sea");
+            if (numero >= 10 && numero <= 20 <);
+                alert ("Esta entre el 10 y el 20")
+
+            }
+            else{
+                alert ("No esta en el intervalo")
+            }
+                
+        
+    </script>
+</body>
+</html>
